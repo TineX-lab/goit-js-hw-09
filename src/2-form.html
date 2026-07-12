@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Feedback | JS Web App</title>
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+
+<body>
+
+  <main>
+    <div class="form-container">
+      <form class="feedback-form" autocomplete="off">
+        <label class="form-label">
+          <span>Email</span>
+          <input type="email" name="email" autofocus />
+        </label>
+        <label class="form-label">
+          <span>Message</span>
+          <textarea name="message" rows="8"></textarea>
+        </label>
+        <button type="submit" class="form-btn">Submit</button>
+      </form>
+
+      <load src="./partials/back-link.html" />
+    </div>
+  </main>
+
+  <load src="./partials/footer.html" />
+  <script type="module" src="./js/2-form.js"></script>
+</body>
+
+</html>
